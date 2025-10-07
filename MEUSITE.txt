@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Guia Passo a Passo: Como Alavancar sua Riqueza</title>
+  <style>
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;line-height:1.6;color:#0b1; background:linear-gradient(180deg,#f7f9fb,#eef6ff);padding:24px}
+    .container{max-width:900px;margin:0 auto;background:#fff;padding:28px;border-radius:12px;box-shadow:0 8px 30px rgba(2,15,40,0.08)}
+    h1{font-size:28px;margin-bottom:6px}
+    h2{font-size:20px;margin-top:22px}
+    p.lead{color:#334155}
+    .steps{counter-reset:step;margin-top:12px}
+    .step{margin:18px 0;padding:16px;border-left:6px solid #0b5; background:#fbfeff;border-radius:8px}
+    .step::before{counter-increment:step;content:counter(step);display:inline-block;background:#0b5;color:#fff;width:32px;height:32px;line-height:32px;text-align:center;border-radius:8px;margin-right:12px;font-weight:700}
+    figure{display:flex;gap:12px;align-items:center;margin:14px 0}
+    figure img{width:120px;height:120px;object-fit:cover;border-radius:8px}
+    footer{font-size:13px;color:#475569;margin-top:18px}
+    .cta{display:inline-block;margin-top:12px;padding:10px 14px;background:#0b5;color:#042;border-radius:8px;text-decoration:none;font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Guia Passo a Passo: Como Alavancar Sua Riqueza</h1>
+    <p class="lead">Um guia prático — mentalidade, habilidades, ações e caminhos escaláveis. Este conteúdo é educacional: aplique com responsabilidade e pesquise antes de investir.</p>
+
+    <figure>
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Warren_Buffett_in_2010.jpg" alt="Warren Buffett">
+      <figcaption><strong>Warren Buffett</strong> — exemplo de investimento de longo prazo e disciplina.</figcaption>
+    </figure>
+
+    <div class="steps">
+      <div class="step">
+        <h2>Passo 1 — Ajuste de mentalidade</h2>
+        <p>Riqueza começa na cabeça: disciplina, paciência e foco em valor criam vantagem. Evite o jogo do enriquecimento rápido — concentre-se em ganhos compostos.</p>
+      </div>
+
+      <div class="step">
+        <h2>Passo 2 — Fundamentos financeiros</h2>
+        <p>Organize suas finanças: controle de despesas, reserva de emergência (3–6 meses), e eliminação de dívidas com altos juros. Aprenda conceitos básicos: juros compostos, inflação, alocação de ativos e fluxo de caixa.</p>
+      </div>
+
+      <div class="step">
+        <h2>Passo 3 — Acelere ganhos (renda ativa)</h2>
+        <p>Melhore sua carreira e aumente renda por meio de especialização. Faça cursos relevantes, peça promoções com provas de resultado e negocie salários. Considere freelancing ou consultoria para aumentar margem de ganhos.</p>
+      </div>
+
+      <div class="step">
+        <h2>Passo 4 — Crie múltiplas fontes de renda</h2>
+        <p>Não dependa apenas do salário. Crie renda passiva: investimentos em ações/dividendos, fundos imobiliários, negócios digitais, produtos com vendas recorrentes ou licenças.</p>
+      </div>
+
+      <div class="step">
+        <h2>Passo 5 — Invista com inteligência</h2>
+        <p>Diversifique entre renda fixa, renda variável e ativos reais. Estude empresas, entenda risco e horizonte de tempo. Use a alavancagem com cuidado — dívida para investir só quando o retorno esperado for superior ao custo e o risco for gerenciável.</p>
+      </div>
+
+      <div class="step">
+        <h2>Passo 6 — Empreender e escalar</h2>
+        <p>Negócios bem-sucedidos escalam: foque em produtos/serviços com alto potencial de margem e repetição. Teste ideias com MVPs, meça indicadores (CAC, LTV) e automatize processos.</p>
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Elon_Musk%2C_2018_%28cropped%29.jpg" alt="Elon Musk">
+          <figcaption><strong>Elon Musk</strong> — exemplo de risco calculado e foco em tecnologia e escala.</figcaption>
+        </figure>
+      </div>
+
+      <div class="step">
+        <h2>Passo 7 — Rede de contatos & mentoria</h2>
+        <p>Networking bem feito abre portas: mentores, sócios e investidores aceleram caminhos. Ofereça valor antes de pedir algo — colabore, compartilhe resultados e peça feedback.</p>
+      </div>
+
+      <div class="step">
+        <h2>Passo 8 — Reinvista ganhos</h2>
+        <p>Reinvista lucros no negócio ou carteira em vez de consumir tudo. A reinversão é o motor da escala e do crescimento composto.</p>
+      </div>
+
+      <div class="step">
+        <h2>Passo 9 — Proteção e governança</h2>
+        <p>Proteja patrimônio com diversificação, seguros e documentação correta (contratos, contabilidade). Planeje impostos eficientemente (com profissional) e cuide da saúde física e mental — sem isso, riqueza é inútil.</p>
+      </div>
+
+      <div class="step">
+        <h2>Passo 10 — Plano prático de 12 meses</h2>
+        <ol>
+          <li>Meses 1–2: Controle de gastos + reserva de emergência.</li>
+          <li>Meses 3–6: Desenvolva uma habilidade de alto valor e comece uma fonte secundária (freelance/loja online).</li>
+          <li>Meses 7–9: Comece a investir sistematicamente (aporte mensal automático).</li>
+          <li>Meses 10–12: Valide um pequeno negócio ou produto digital e reinvista lucros.</li>
+        </ol>
+      </div>
+
+      <div class="step">
+        <h2>Passo 11 — Evite armadilhas</h2>
+        <p>Cuidado com promessas de enriquecimento rápido, pirâmides e investimentos que não explicam riscos. Busque provas: números, cases, reviews e transparência.</p>
+      </div>
+
+      <div class="step">
+        <h2>Passo 12 — Inspiração e exemplos</h2>
+        <p>Estude trajetórias — cada uma é única. Aprenda com quem escalou riqueza por inovação, investimentos ou criação de mercados.</p>
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jeff_Bezos_2016.jpg" alt="Jeff Bezos">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Oprah_Winfrey.jpg" alt="Oprah Winfrey" style="margin-left:12px">
+          <figcaption><strong>Jeff Bezos</strong> e <strong>Oprah Winfrey</strong> — exemplos de criação de novos modelos de negócio e marca pessoal.</figcaption>
+        </figure>
+      </div>
+
+    </div>
+
+    <footer>
+      <p>Observação: este guia é educativo. Procure um consultor financeiro antes de tomar decisões de investimento. Aplique os passos com disciplina e foco no longo prazo.</p>
+      <a class="cta" href="#" onclick="alert('Copie este HTML e hospede num servidor ou abra localmente como .html')">Como usar este arquivo</a>
+    </footer>
+  </div>
+</body>
+</html>
